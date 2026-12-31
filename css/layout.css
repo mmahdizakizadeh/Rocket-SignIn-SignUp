@@ -176,3 +176,15 @@
 .container.sign-up-mode .right-panel {
   pointer-events: all;
 }
+
+.sign-up-form {
+  visibility: hidden;
+}
+
+.container.sign-up-mode .sign-up-form {
+  visibility: visible;
+}
+
+.container.sign-up-mode .sign-in-form {
+  visibility: hidden;
+}
